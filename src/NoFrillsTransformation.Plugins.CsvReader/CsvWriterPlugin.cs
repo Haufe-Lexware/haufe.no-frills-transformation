@@ -131,7 +131,7 @@ namespace NoFrillsTransformation.Plugins.Csv
                 return "";
             bool containsDelimiter = value.Contains(_delimiter);
             bool containsQuote = value.Contains('"');
-            bool containsNewline = value.Contains('\n');
+            bool containsNewline = value.Contains('\r') || value.Contains('\n');
             if (containsDelimiter
                 || containsQuote
                 || containsNewline)
